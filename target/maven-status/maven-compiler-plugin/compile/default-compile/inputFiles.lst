@@ -1,0 +1,11 @@
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/CartSignalApplication.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/domain/AbandonedCart.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/service/CartTransitionScheduler.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/utils/SpintaxParser.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/service/IngestionService.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/repository/AbandonedCartRepository.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/domain/WaitingRoomCart.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/dto/TrackerEventRequest.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/repository/WaitingRoomCartRepository.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/communication/service/EmailRecoveryService.java
+/Users/omarfaysal/Documents/cartsignal/src/main/java/com/cartsignal/ingestion/controller/IngestionController.java

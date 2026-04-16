@@ -1,0 +1,13 @@
+com/cartsignal/communication/service/EmailRecoveryService.class
+com/cartsignal/ingestion/controller/IngestionController.class
+com/cartsignal/utils/SpintaxParser.class
+com/cartsignal/ingestion/domain/WaitingRoomCart.class
+com/cartsignal/ingestion/repository/AbandonedCartRepository.class
+com/cartsignal/ingestion/domain/WaitingRoomCart$WaitingRoomCartBuilder.class
+com/cartsignal/ingestion/dto/TrackerEventRequest.class
+com/cartsignal/ingestion/repository/WaitingRoomCartRepository.class
+com/cartsignal/ingestion/domain/AbandonedCart$AbandonedCartBuilder.class
+com/cartsignal/CartSignalApplication.class
+com/cartsignal/ingestion/service/CartTransitionScheduler.class
+com/cartsignal/ingestion/domain/AbandonedCart.class
+com/cartsignal/ingestion/service/IngestionService.class
